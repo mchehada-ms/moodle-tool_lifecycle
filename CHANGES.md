@@ -1,6 +1,10 @@
 CHANGELOG
 =========
 
+Unreleased
+----------
+* [FEATURE] New step "Waiting period" which holds courses for a configurable period before they proceed (#317)
+
 5.2.4 (2026-11-23)
 ------------------
 * [FIXED] Fix the step email bug regarding deleted courses
